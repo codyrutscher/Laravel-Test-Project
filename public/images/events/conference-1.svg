@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="conference event artwork">
+    <defs>
+        <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#0ea5e9"/>
+            <stop offset="1" stop-color="#2563eb"/>
+        </linearGradient>
+    </defs>
+    <rect width="1280" height="720" fill="url(#g)"/>
+    <circle cx="640" cy="360" r="260" fill="#4f46e5" opacity="0.18"/>
+        <circle cx="200" cy="120" r="160" fill="#ffffff" opacity="0.08"/>
+    <text x="64" y="660" font-family="Instrument Sans, system-ui, sans-serif" font-size="48" font-weight="700" fill="#ffffff" opacity="0.92">Conference</text>
+</svg>
